@@ -12,7 +12,7 @@
 
 - 📫 How to reach me **maibrahim131@gmail.com**
 
-- ⚡ Fun fact **I'm always happy to see the half full of glass**
+- ⚡ Fun fact **I have nothing to say here**
 
 - 👨‍💻 All of my projects are available at **[https://xkenda.github.io/My_portifolio/](https://xkenda.github.io/My_portifolio/)**
 
