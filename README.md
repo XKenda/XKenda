@@ -1,12 +1,12 @@
 # Hi 👋, I'm Mahmoud Ibrahim
 
-### A passionate Full Stack Wen developer
+### A passionate Full Stack Web developer
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=XKenda&label=Profile views&color=0e75b6&style=flat" alt="XKenda" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=XKenda" alt="XKenda" /></a> </p>
 
-- 🔭 I'm currently working on **A MERN Stack project**
+- 🔭 I'm currently working on **A PERN Stack project**
 
 - 💬 Ask me about **React.js, Node.js, Frontend Development, Backend Development**
 
