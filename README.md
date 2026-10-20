@@ -14,9 +14,9 @@
 
 - ⚡ Fun fact **I have nothing to say here**
 
-- 👨‍💻 All of my projects are available at **[https://xkenda.github.io/My_portifolio/](https://xkenda.github.io/My_portifolio/)**
+- 👨‍💻 All of my projects are available at **[My PortFolio](https://xkenda.github.io/My_portifolio/)**
 
-- 📄 Know about my experiences **[https://drive.google.com/drive/folders/1aEsnkQ34WGe-g4ivtnKnSyyGovld6VC-?usp=drive_link](https://drive.google.com/drive/folders/1aEsnkQ34WGe-g4ivtnKnSyyGovld6VC-?usp=drive_link)**
+- 📄 Know about my experiences **[Resume](https://drive.google.com/file/d/1R60MZZQelsRrjoT7OTOI6AXXkov5FdIG/view?usp=drive_link)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
